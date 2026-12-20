@@ -16,17 +16,15 @@ Dos dashboards de ventas construidos en Power BI, con KPIs, medidas DAX y una na
 Dashboard de dos vistas, un resumen ejecutivo y un detalle, con ventas de 2024 y 2025 en Perú, Chile y Colombia.
 
 **Resultados**
-- Ingresos de 5,53 M, costos de 3,59 M y **margen de ganancia del 35 %**.
+- Ingresos de 5,53 M, costos de 3,59 M y **margen de ganancia del 35,1 %**.
 - Perú (2,2 M) y Chile (2,0 M) concentran la mayor parte de las ventas; Colombia aporta 1,3 M.
-- Los ingresos de 2025 **cayeron un 7 %** (-195 mil) frente a 2024.
+- Los ingresos de 2025 **cayeron un 6,8 %** (-195 mil) frente a 2024.
 - La caída no cambia la estacionalidad del negocio: se concentra en la **temporada de verano** (de 1,2 M a 1,0 M) y en el **segmento Premium** (de 1,4 M a 1,2 M), lo que redujo las ventas de ticket alto (de 2,1 M a 1,9 M). El resto de temporadas y segmentos se mantuvo estable.
 
 **Recomendación:** enfocar la estrategia comercial en retener y reactivar a los clientes Premium y recuperar el volumen de ventas altas antes de la próxima temporada de verano.
 
 ![Andes Retail, resumen](andes-retail/resumen.png)
 ![Andes Retail, detalle](andes-retail/detalle.png)
-
-*Nota: la tarjeta de ingresos redondea a millones. El total exacto es 5.531.994, como se ve en la tabla de la página de detalle.*
 
 ---
 
@@ -52,8 +50,6 @@ Dashboard de tres páginas sobre **8.500 ventas de propiedades** en Ciudad de M�
 ![Inmobiliario, overview (2024)](andes-real-estate/overview.png)
 ![Inmobiliario, análisis comercial](andes-real-estate/analisis_comercial.png)
 ![Inmobiliario, cohortes](andes-real-estate/cohortes.png)
-
-*Nota: el overview se muestra con el filtro de año en 2024. Las demás páginas incluyen 2023 y 2024.*
 
 ---
 
